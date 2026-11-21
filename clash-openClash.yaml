@@ -91,7 +91,6 @@ proxy-groups:
   - { name: GitHub, <<: *default }
   - { name: Telegram, <<: *default }
   - { name: Apple, <<: *default }
-  - { name: Perplexity, <<: *default }
   - { name: Netflix, <<: *default }
   - { name: 国外, <<: *default }
   - { name: 其他, <<: *default }
@@ -146,7 +145,6 @@ rule-providers:
   ChatGPT_Domain: { <<: *domain, url: "https://raw.githubusercontent.com/ShuaichenLau/meta-rules-dat/refs/heads/meta/geo/geosite/openai.mrs" }
   Claude_Classical: { <<: *classical, url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Claude/Claude.list" }
   Adobe_Classical: { <<: *classical, url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Shadowrocket/Adobe/Adobe.list" }
-  Perplexity_Domain: { <<: *domain, url: "https://raw.githubusercontent.com/ShuaichenLau/meta-rules-dat/refs/heads/meta/geo/geosite/perplexity.mrs" }
   GitHub_Domain: { <<: *domain, url: "https://raw.githubusercontent.com/ShuaichenLau/meta-rules-dat/meta/geo/geosite/github.mrs" }
   Telegram_Domain: { <<: *domain, url: "https://raw.githubusercontent.com/ShuaichenLau/meta-rules-dat/meta/geo/geosite/telegram.mrs" }
   Telegram_IP: { <<: *ip, url: "https://raw.githubusercontent.com/ShuaichenLau/meta-rules-dat/meta/geo/geoip/telegram.mrs" }
@@ -213,7 +211,6 @@ rules:
   - RULE-SET,x_domain,Meta AI
   - RULE-SET,Facebook_IP,Meta AI,no-resolve
   - RULE-SET,Facebook_Domain,Meta AI
-  - RULE-SET,Perplexity_Domain,Perplexity
 
   - RULE-SET,Telegram_Domain,Telegram
   - RULE-SET,Telegram_IP,Telegram,no-resolve
